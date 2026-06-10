@@ -591,6 +591,13 @@ p {
   transform: rotate(28deg);
 }
 
+.client-logo-stella img {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+  transform: translateX(-10px);
+}
+
 .client-tag {
   width: fit-content;
   min-height: 28px;
