@@ -1,27 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
   <title id="title">Stella Octangula mark</title>
-  <desc id="desc">A neon red and blue origami star mark inspired by the Stella Octangula studio icon.</desc>
+  <desc id="desc">Neon red, blue, and violet origami star mark for Stella Octangula.</desc>
   <defs>
-    <linearGradient id="starGradient" x1="78" y1="88" x2="444" y2="432" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ff2b21"/>
-      <stop offset="0.46" stop-color="#ff005d"/>
-      <stop offset="0.78" stop-color="#8948ff"/>
-      <stop offset="1" stop-color="#1ed5c3"/>
+    <radialGradient id="redGlow" cx="34%" cy="30%" r="48%">
+      <stop offset="0" stop-color="#ff2b21" stop-opacity="0.95"/>
+      <stop offset="0.48" stop-color="#ff005d" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ff005d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="68%" cy="60%" r="50%">
+      <stop offset="0" stop-color="#375bff" stop-opacity="0.86"/>
+      <stop offset="0.55" stop-color="#ad31ff" stop-opacity="0.54"/>
+      <stop offset="1" stop-color="#1ed5c3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topFacet" x1="280" y1="90" x2="470" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff7b67"/>
+      <stop offset="0.42" stop-color="#ff2a35"/>
+      <stop offset="1" stop-color="#b41468"/>
     </linearGradient>
-    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="26" result="blur"/>
-      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0.9  0 0.2 0 0 0.05  0 0 1 0 1  0 0 0 0.8 0" result="colored"/>
-      <feMerge>
-        <feMergeNode in="colored"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <linearGradient id="leftFacet" x1="120" y1="300" x2="395" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff3b2a"/>
+      <stop offset="0.55" stop-color="#ff2452"/>
+      <stop offset="1" stop-color="#3588ff"/>
+    </linearGradient>
+    <linearGradient id="rightFacet" x1="510" y1="210" x2="676" y2="575" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2f56ff"/>
+      <stop offset="0.55" stop-color="#8b3dff"/>
+      <stop offset="1" stop-color="#ff38d5"/>
+    </linearGradient>
+    <linearGradient id="centerFacet" x1="274" y1="360" x2="548" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3b1538"/>
+      <stop offset="0.48" stop-color="#311c63"/>
+      <stop offset="1" stop-color="#1b0f23"/>
+    </linearGradient>
+    <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="facetGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#ffffff" flood-opacity="0.28"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="16" flood-color="#ff005d" flood-opacity="0.22"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="18" flood-color="#1ed5c3" flood-opacity="0.16"/>
     </filter>
   </defs>
-  <rect width="512" height="512" fill="none"/>
-  <g filter="url(#glow)">
-    <path d="M101 308 188 151l66 122 157-88-91 153 90 58-137 7-37 67-30-94z" fill="url(#starGradient)" opacity="0.92"/>
-    <path d="M101 308 188 151l66 122m-153 35 153-35m0 0 157-88-91 153m-66-65 66 65m0 0 90 58-137 7m47-65-47 65m0 0-37 67-30-94m67 27-67-27m0 0-105 33" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
-    <path d="M101 308 188 151l66 122 157-88" fill="none" stroke="#ff3a35" stroke-width="16" stroke-linecap="round" opacity="0.45"/>
-    <path d="M320 338 410 396l-137 7-37 67" fill="none" stroke="#5b6dff" stroke-width="16" stroke-linecap="round" opacity="0.5"/>
+
+  <rect width="800" height="800" fill="none"/>
+  <g filter="url(#softBlur)" opacity="0.9">
+    <ellipse cx="305" cy="292" rx="255" ry="230" fill="url(#redGlow)"/>
+    <ellipse cx="505" cy="505" rx="275" ry="235" fill="url(#blueGlow)"/>
+  </g>
+
+  <g filter="url(#facetGlow)" stroke="#fff4ff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="329,104 242,391 430,276" fill="url(#topFacet)"/>
+    <polygon points="133,320 274,296 190,398" fill="#ff302f"/>
+    <polygon points="189,605 274,391 399,552" fill="url(#leftFacet)"/>
+    <polygon points="274,391 545,335 399,552" fill="url(#centerFacet)"/>
+    <polygon points="552,228 690,158 602,324 545,335" fill="url(#rightFacet)"/>
+    <polygon points="545,335 649,546 399,552" fill="url(#rightFacet)"/>
+    <polygon points="399,552 474,579 442,666" fill="#8c36ff"/>
+  </g>
+
+  <g fill="none" stroke="#ffd9ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.78">
+    <path d="M133 320 274 391 274 296"/>
+    <path d="M274 391 430 276 545 335"/>
+    <path d="M545 335 602 324 690 158"/>
+    <path d="M399 552 545 335"/>
+    <path d="M399 552 474 579"/>
   </g>
 </svg>

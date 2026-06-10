@@ -592,10 +592,9 @@ p {
 }
 
 .client-logo-stella img {
-  width: 88px;
-  height: 88px;
+  width: 108px;
+  height: 108px;
   object-fit: contain;
-  transform: translateX(-10px);
 }
 
 .client-tag {
